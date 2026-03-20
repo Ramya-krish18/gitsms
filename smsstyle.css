@@ -1,0 +1,144 @@
+body
+{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(243, 227, 240);
+}
+
+.header 
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.header img 
+{
+    width: 60px;
+    height: 60px;
+}
+.main-container 
+{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 20px;
+}
+
+.row 
+{
+    display: flex;
+    gap: 20px;
+}
+
+.left 
+{
+    width: 50%;
+    background-color: rgb(63, 224, 224);
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.right 
+{
+    width: 50%;
+    background-color: rgb(63, 224, 224);
+    padding: 20px;
+    border-radius: 6px;
+}
+
+table 
+{
+    width: 100%;
+    border-collapse: collapse;  
+}
+
+th,
+    td 
+    {
+         padding: 8px;
+         text-align: center;
+    }
+h1
+{
+    text-align: center;
+    color: rgb(16, 16, 17);
+}
+form
+{
+    width: 500px;
+    margin: auto;
+    background: rgb(73, 212, 212);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgb(236, 149, 149);
+}
+label
+{
+    display: inline-block;
+    width: 200px;
+    margin-bottom: 10px;
+}
+button
+{
+    padding: 8px 15px;
+    margin-top: 10px;
+    background-color: aquamarine;
+    color: rgb(17, 13, 13);
+
+}
+.header
+{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap: 15px;
+}
+.menu
+{
+    background-color:#1f6f8b;
+    padding:10px;
+}
+.menu ul
+{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+}
+.menu ul li
+{
+    margin-right:20px;
+}
+
+.menu ul li a
+{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    padding:8px 15px;
+}
+
+.menu ul li a:hover
+{
+    background-color:#99f6e4;
+    color:black;
+    border-radius:5px;
+}
+
+.button
+{
+    background-color:#4761f1;
+    color: rgb(214, 240, 252);
+    padding: 8px 15px;
+    border: navy;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 3px;
+}
+
+.button:hover
+{
+    background-color: #471ffc;
+}

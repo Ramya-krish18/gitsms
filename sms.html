@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <title>Student Management System</title>
+   <link rel="stylesheet" href="smsstyle.css">
+   <script src="smsscript.js"></script>
+   
+   <!--<meta charset="UTF-8">
+   <link rel="stylesheet" href="smsstyle.css">
+   <script src="smsscript.js"></script>-->
+</head>
+
+<body>
+
+   <div class="header">
+      <img src="login.png">
+      <h1>Student Management System</h1>
+   </div>
+
+<div class="menu">
+    <ul>
+        <li><a href="#student" onclick="showSection('student')">Student Details</a></li>
+        <li><a href="#academic" onclick="showSection('academic')">Academic Details</a></li>
+   </ul>
+   <div class="main-container">
+
+     
+      <div class="row">
+
+         <div class="left">
+         <section id="student">
+            <fieldset>
+               <legend>Student Form</legend>
+               <form id="studentForm">
+                  <label>Student Name<span style="color:red">*</span></label>
+                  <input type="text" id="name"><span id="nameError" style="color:red"></span><br><br>
+
+                  <label>Student ID<span style="color:red">*</span></label>
+                  <input type="text" id="sid"><span id="idError" style="color:red"></span><br><br>
+
+                  <label>Date of Birth<span style="color:red">*</span></label>
+                  <input type="date" id="dob"><span id="dobError" style="color:red"></span><br><br>
+
+                  <label>Gender<span style="color:red">*</span></label>
+                  <input type="radio" name="gender" value="Male"> Male
+                  </label>
+                  <label><input type="radio" name="gender" value="Female"> Female</label><span id="genderError"
+                     style="color:red"></span><br><br>
+                  <label for="phone">Contact Number<span style="color:red">*</span></label>
+                  <input type="tel" id="phone" name="phone" maxlength="10" placeholder="Enter 10-digit number"><span
+                     id="phoneError" style="color:red"></span><br><br>
+                  <label for="email">Email ID</label>
+                  <input type="email" id="email" name="email" placeholder="example@gmail.com"><br><br>
+
+                  <button type="button" class="button" onclick="addStudent()">Submit</button>
+                  <button type="button" class="button" onclick="clearForm()">Clear</button>
+               </form>
+            </fieldset>
+            </section>
+         </div>
+
+
+         <div class="right">
+            <form>
+            <fieldset>
+               <center><input type="text" id="search" name="search" placeholder="ID or name">
+                  <button type="button" class="button" onclick="searchbyStudentIdOrName()">Search by name or ID</button><br><br>
+               </center>
+               <legend>Student List</legend>
+
+               <table border="2" id="studentTable">
+
+                  <tr>
+                     <th>S.No</th>
+                     <th>Name</th>
+                     <th>ID</th>
+                     <th>DOB</th>
+                     <th>Gender</th>
+                     <th>Phone</th>
+                     <th>Email</th>
+                  </tr>
+
+               </table>
+
+            </fieldset>
+         </form>
+         </div>
+
+      </div>
+
+
+        <center><h1>Academic Details</h1></center>
+      
+      <div class="row">
+          
+         <div class="left">
+         <section id="academic">
+            <fieldset>
+               <legend> Academic Form</legend>
+
+               <form id="academicForm">
+
+                  <label>Student ID<span style="color:red">*</span></label>
+                  <select id="asid" onchange="fillStudentName()">
+                     <option value="">Select Student</option>
+                  </select>
+                  <span id="asidError" style="color:red"></span><br><br>
+
+                  <label>Student Name</label>
+                  <input type="text" id="aname" readonly><br><br>
+
+                  <label>Mark1<span style="color:red">*</span></label>
+                  <input type="number" id="mark1"><span id="mark1Error" style="color:red"></span><br><br>
+
+                  <label>Mark2<span style="color:red">*</span></label>
+                  <input type="number" id="mark2"><span id="mark2Error" style="color:red"></span><br><br>
+
+                  <label>Mark3<span style="color:red">*</span></label>
+                  <input type="number" id="mark3"><span id="mark3Error" style="color:red"></span><br><br>
+
+                  <label>Mark4<span style="color:red">*</span></label>
+                  <input type="number" id="mark4"><span id="mark4Error" style="color:red"></span><br><br>
+
+                  <label>Mark5<span style="color:red">*</span></label>
+                  <input type="number" id="mark5"><span id="mark5Error" style="color:red"></span><br><br>
+
+                 <button type="button"  class="button" onclick="addAcademic()">Submit</button>
+                  <button type="button" class="button" onclick="clearAcademic()">Clear</button>
+
+               </form>
+            </fieldset>
+         </section>
+         </div>
+
+
+         <div class="right">
+            <form>
+            <fieldset>
+               <legend>Mark List</legend>
+               <center><input type="text" id="searchAcademic" name="search" placeholder="ID or name">
+                  <button type="button" class="button" onclick="searchbyAcademicIdOrName()">Search by name or ID</button>
+               </center>
+               <h2>Academic Table</h2>
+
+               <table border="2" id="academicTable">
+
+                  <tr>
+                     <th>S.No</th>
+                     <th>Name</th>
+                     <th>ID</th>
+                     <th>M1</th>
+                     <th>M2</th>
+                     <th>M3</th>
+                     <th>M4</th>
+                     <th>M5</th>
+                     <th>Total</th>
+                     <th>Average</th>
+                  </tr>
+
+               </table>
+                
+            </fieldset>
+        </form>
+         </div>
+
+      </div>
+
+   </div>
+
+</body>
+
+</html>
